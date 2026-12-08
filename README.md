@@ -1,4 +1,4 @@
-# Pulso · tablero en vivo
+# IO-Dashboard · tablero en vivo
 
 ![Licencia: todos los derechos reservados](https://img.shields.io/badge/licencia-todos%20los%20derechos%20reservados-b91c1c) ![No es open source](https://img.shields.io/badge/open%20source-no-b91c1c)
 
@@ -12,7 +12,7 @@
 
 Demo de **IO Consulting**: toda la información de un negocio en una sola pantalla activa, sincronizada y fácil de leer.
 
-El problema que resuelve: los datos del negocio están repartidos entre el sistema de gestión, la pasarela de cobros, la tienda online, el banco y varias planillas. Para saber cómo va el día alguien tiene que abrir cinco pantallas y armar el número a mano. Pulso junta esas fuentes, se actualiza solo y avisa cuando un dato está demorado.
+El problema que resuelve: los datos del negocio están repartidos entre el sistema de gestión, la pasarela de cobros, la tienda online, el banco y varias planillas. Para saber cómo va el día alguien tiene que abrir cinco pantallas y armar el número a mano. IO-Dashboard junta esas fuentes, se actualiza solo y avisa cuando un dato está demorado.
 
 > Los datos son simulados. Cada panel indica de qué sistema vendría su información en una implementación real.
 

@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Pulso — gráficos SVG livianos
+   IO-Dashboard — gráficos SVG livianos
    Idea tomada de Grafana: cursor compartido. Todos los gráficos temporales
    escuchan el mismo bus (Sync) y marcan el mismo instante a la vez.
    ========================================================================== */

@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Pulso — capa de datos simulada
+   IO-Dashboard — capa de datos simulada
    Determinística: el mismo negocio, sucursal y hora siempre dan el mismo número,
    así cambiar de período no "inventa" datos nuevos. Lo único aleatorio son los
    eventos en vivo, que se suman encima.

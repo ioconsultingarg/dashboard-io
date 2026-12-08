@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Pulso — coreografía con Anime.js v4
+   IO-Dashboard — coreografía con Anime.js v4
    Mejora progresiva: si la librería no carga (por ejemplo al abrir el archivo
    con doble clic) o la persona pidió menos movimiento, todo sigue funcionando
    y simplemente aparece en su estado final.

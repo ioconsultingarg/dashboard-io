@@ -1,6 +1,6 @@
 # Créditos de terceros
 
-El código de Pulso es propio de IO Consulting (ver `LICENSE`). Las piezas de esta lista vienen de proyectos de
+El código de IO-Dashboard es propio de IO Consulting (ver `LICENSE`). Las piezas de esta lista vienen de proyectos de
 terceros con licencia abierta y conservan su licencia original.
 
 | Pieza | Dónde está | Origen | Autor | Licencia |

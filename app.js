@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Pulso — orquestación del tablero
+   IO-Dashboard — orquestación del tablero
    Estado → datos → paneles. Un solo ciclo de actualización para todo,
    así nunca hay dos paneles mostrando momentos distintos.
    ========================================================================== */
@@ -186,7 +186,7 @@
     const R = RANGES[state.range];
     $("#company").textContent = V.company;
     $("#dash-name").textContent = V.dashName;
-    document.title = `${V.company} · Pulso`;
+    document.title = `${V.company} · IO-Dashboard`;
     const curLabel = state.range === "hoy" ? "Hoy" : "Período actual";
 
     // Fila 1
